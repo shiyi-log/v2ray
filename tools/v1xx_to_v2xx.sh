@@ -52,7 +52,7 @@ v2ray_transport=$v2ray_transport
 v2ray_port=$v2ray_port
 
 #---- UUID -----
-v2ray_id=$v2ray_port
+v2ray_id=$v2ray_id
 
 #---- alterId -----
 alterId=233
